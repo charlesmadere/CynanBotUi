@@ -13,7 +13,7 @@ export default define.page(function Home(ctx) {
       <Head>
         <title>Fresh counter</title>
       </Head>
-      <div class="max-w-screen-md mx-auto flex flex-col items-center justify-center">
+      <div class="max-w-3xl mx-auto flex flex-col items-center justify-center">
         <img
           class="my-6"
           src="/logo.svg"
